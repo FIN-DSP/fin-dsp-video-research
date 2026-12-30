@@ -10,3 +10,5 @@ Seventy-five blend modes, cataloged as individual screen outputs: modulation, lo
 - Paper: FIN-DSP-VR-2026-003, `FIN-DSP-SEVENTYFIVE-MODES-VIDEO-RESEARCH.pdf`
 
 Part of FIN-DSP: https://fin-dsp.github.io/
+
+Copyright © 2026 Resofactor / FIN-DSP. All rights reserved. See COPYRIGHT.md. No licence is granted to copy, redistribute, or build commercial products from this work without written permission.

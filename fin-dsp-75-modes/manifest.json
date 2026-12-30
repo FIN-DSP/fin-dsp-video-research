@@ -453,5 +453,7 @@
    "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/75-wavelet.jpg"
   }
  ],
- "repo": "FIN-DSP/fin-dsp-video-research"
+ "repo": "FIN-DSP/fin-dsp-video-research",
+ "copyright": "Copyright \u00a9 2026 Resofactor / FIN-DSP. All rights reserved. No licence granted without written permission.",
+ "watermark": "FIN-DSP white Orbitron on every asset"
 }
