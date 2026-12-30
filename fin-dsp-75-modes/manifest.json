@@ -1,0 +1,457 @@
+{
+ "base": "https://fin-dsp.github.io/fin-dsp-video-research/",
+ "count": 75,
+ "modes": [
+  {
+   "slug": "01-mix",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/01-mix-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/01-mix-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/01-mix.jpg"
+  },
+  {
+   "slug": "02-xfade",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/02-xfade-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/02-xfade-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/02-xfade.jpg"
+  },
+  {
+   "slug": "03-add",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/03-add-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/03-add-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/03-add.jpg"
+  },
+  {
+   "slug": "04-sync",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/04-sync-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/04-sync-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/04-sync.jpg"
+  },
+  {
+   "slug": "05-sync-win",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/05-sync-win-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/05-sync-win-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/05-sync-win.jpg"
+  },
+  {
+   "slug": "06-sync-1-2-win",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/06-sync-1-2-win-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/06-sync-1-2-win-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/06-sync-1-2-win.jpg"
+  },
+  {
+   "slug": "07-bend-plus",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/07-bend-plus-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/07-bend-plus-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/07-bend-plus.jpg"
+  },
+  {
+   "slug": "08-bend-minus",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/08-bend-minus-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/08-bend-minus-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/08-bend-minus.jpg"
+  },
+  {
+   "slug": "09-bend-plus-minus",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/09-bend-plus-minus-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/09-bend-plus-minus-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/09-bend-plus-minus.jpg"
+  },
+  {
+   "slug": "10-pwm",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/10-pwm-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/10-pwm-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/10-pwm.jpg"
+  },
+  {
+   "slug": "11-asym-plus",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/11-asym-plus-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/11-asym-plus-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/11-asym-plus.jpg"
+  },
+  {
+   "slug": "12-asym-minus",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/12-asym-minus-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/12-asym-minus-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/12-asym-minus.jpg"
+  },
+  {
+   "slug": "13-asym-plus-minus",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/13-asym-plus-minus-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/13-asym-plus-minus-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/13-asym-plus-minus.jpg"
+  },
+  {
+   "slug": "14-flip",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/14-flip-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/14-flip-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/14-flip.jpg"
+  },
+  {
+   "slug": "15-mirror",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/15-mirror-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/15-mirror-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/15-mirror.jpg"
+  },
+  {
+   "slug": "16-remap1",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/16-remap1-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/16-remap1-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/16-remap1.jpg"
+  },
+  {
+   "slug": "17-remap2",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/17-remap2-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/17-remap2-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/17-remap2.jpg"
+  },
+  {
+   "slug": "18-remap3",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/18-remap3-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/18-remap3-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/18-remap3.jpg"
+  },
+  {
+   "slug": "19-remap4",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/19-remap4-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/19-remap4-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/19-remap4.jpg"
+  },
+  {
+   "slug": "20-quantize",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/20-quantize-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/20-quantize-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/20-quantize.jpg"
+  },
+  {
+   "slug": "21-pd",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/21-pd-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/21-pd-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/21-pd.jpg"
+  },
+  {
+   "slug": "22-fm",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/22-fm-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/22-fm-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/22-fm.jpg"
+  },
+  {
+   "slug": "23-fm-noise",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/23-fm-noise-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/23-fm-noise-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/23-fm-noise.jpg"
+  },
+  {
+   "slug": "24-fm-sub",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/24-fm-sub-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/24-fm-sub-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/24-fm-sub.jpg"
+  },
+  {
+   "slug": "25-am",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/25-am-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/25-am-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/25-am.jpg"
+  },
+  {
+   "slug": "26-am-noise",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/26-am-noise-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/26-am-noise-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/26-am-noise.jpg"
+  },
+  {
+   "slug": "27-am-sub",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/27-am-sub-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/27-am-sub-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/27-am-sub.jpg"
+  },
+  {
+   "slug": "28-rm",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/28-rm-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/28-rm-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/28-rm.jpg"
+  },
+  {
+   "slug": "29-rm-noise",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/29-rm-noise-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/29-rm-noise-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/29-rm-noise.jpg"
+  },
+  {
+   "slug": "30-rm-sub",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/30-rm-sub-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/30-rm-sub-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/30-rm-sub.jpg"
+  },
+  {
+   "slug": "31-false",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/31-false-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/31-false-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/31-false.jpg"
+  },
+  {
+   "slug": "32-and",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/32-and-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/32-and-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/32-and.jpg"
+  },
+  {
+   "slug": "33-a-and-not-b",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/33-a-and-not-b-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/33-a-and-not-b-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/33-a-and-not-b.jpg"
+  },
+  {
+   "slug": "34-a",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/34-a-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/34-a-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/34-a.jpg"
+  },
+  {
+   "slug": "35-not-a-and-b",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/35-not-a-and-b-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/35-not-a-and-b-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/35-not-a-and-b.jpg"
+  },
+  {
+   "slug": "36-b",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/36-b-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/36-b-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/36-b.jpg"
+  },
+  {
+   "slug": "37-xor",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/37-xor-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/37-xor-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/37-xor.jpg"
+  },
+  {
+   "slug": "38-or",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/38-or-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/38-or-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/38-or.jpg"
+  },
+  {
+   "slug": "39-nor",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/39-nor-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/39-nor-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/39-nor.jpg"
+  },
+  {
+   "slug": "40-xnor",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/40-xnor-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/40-xnor-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/40-xnor.jpg"
+  },
+  {
+   "slug": "41-not-b",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/41-not-b-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/41-not-b-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/41-not-b.jpg"
+  },
+  {
+   "slug": "42-a-or-not-b",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/42-a-or-not-b-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/42-a-or-not-b-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/42-a-or-not-b.jpg"
+  },
+  {
+   "slug": "43-not-a",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/43-not-a-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/43-not-a-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/43-not-a.jpg"
+  },
+  {
+   "slug": "44-not-a-or-b",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/44-not-a-or-b-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/44-not-a-or-b-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/44-not-a-or-b.jpg"
+  },
+  {
+   "slug": "45-nand",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/45-nand-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/45-nand-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/45-nand.jpg"
+  },
+  {
+   "slug": "46-true",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/46-true-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/46-true-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/46-true.jpg"
+  },
+  {
+   "slug": "47-comparator",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/47-comparator-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/47-comparator-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/47-comparator.jpg"
+  },
+  {
+   "slug": "48-multiply",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/48-multiply-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/48-multiply-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/48-multiply.jpg"
+  },
+  {
+   "slug": "49-divide",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/49-divide-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/49-divide-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/49-divide.jpg"
+  },
+  {
+   "slug": "50-subtract",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/50-subtract-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/50-subtract-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/50-subtract.jpg"
+  },
+  {
+   "slug": "51-ricci-flow",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/51-ricci-flow-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/51-ricci-flow-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/51-ricci-flow.jpg"
+  },
+  {
+   "slug": "52-mean-curvature",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/52-mean-curvature-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/52-mean-curvature-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/52-mean-curvature.jpg"
+  },
+  {
+   "slug": "53-curve-shortening",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/53-curve-shortening-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/53-curve-shortening-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/53-curve-shortening.jpg"
+  },
+  {
+   "slug": "54-beltrami-flow",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/54-beltrami-flow-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/54-beltrami-flow-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/54-beltrami-flow.jpg"
+  },
+  {
+   "slug": "55-level-set",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/55-level-set-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/55-level-set-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/55-level-set.jpg"
+  },
+  {
+   "slug": "56-geodesic-map",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/56-geodesic-map-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/56-geodesic-map-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/56-geodesic-map.jpg"
+  },
+  {
+   "slug": "57-heat-diffusion",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/57-heat-diffusion-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/57-heat-diffusion-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/57-heat-diffusion.jpg"
+  },
+  {
+   "slug": "58-perona-malik",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/58-perona-malik-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/58-perona-malik-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/58-perona-malik.jpg"
+  },
+  {
+   "slug": "59-wave-equation",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/59-wave-equation-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/59-wave-equation-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/59-wave-equation.jpg"
+  },
+  {
+   "slug": "60-poisson-laplace",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/60-poisson-laplace-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/60-poisson-laplace-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/60-poisson-laplace.jpg"
+  },
+  {
+   "slug": "61-helmholtz",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/61-helmholtz-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/61-helmholtz-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/61-helmholtz.jpg"
+  },
+  {
+   "slug": "62-schrodinger",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/62-schrodinger-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/62-schrodinger-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/62-schrodinger.jpg"
+  },
+  {
+   "slug": "63-burgers-shock",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/63-burgers-shock-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/63-burgers-shock-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/63-burgers-shock.jpg"
+  },
+  {
+   "slug": "64-kdv-soliton",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/64-kdv-soliton-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/64-kdv-soliton-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/64-kdv-soliton.jpg"
+  },
+  {
+   "slug": "65-sine-gordon",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/65-sine-gordon-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/65-sine-gordon-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/65-sine-gordon.jpg"
+  },
+  {
+   "slug": "66-gray-scott",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/66-gray-scott-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/66-gray-scott-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/66-gray-scott.jpg"
+  },
+  {
+   "slug": "67-fitzhugh-nagumo",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/67-fitzhugh-nagumo-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/67-fitzhugh-nagumo-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/67-fitzhugh-nagumo.jpg"
+  },
+  {
+   "slug": "68-navier-stokes",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/68-navier-stokes-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/68-navier-stokes-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/68-navier-stokes.jpg"
+  },
+  {
+   "slug": "69-optical-flow",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/69-optical-flow-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/69-optical-flow-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/69-optical-flow.jpg"
+  },
+  {
+   "slug": "70-kuramoto",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/70-kuramoto-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/70-kuramoto-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/70-kuramoto.jpg"
+  },
+  {
+   "slug": "71-lorenz-chaos",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/71-lorenz-chaos-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/71-lorenz-chaos-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/71-lorenz-chaos.jpg"
+  },
+  {
+   "slug": "72-linear-equation",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/72-linear-equation-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/72-linear-equation-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/72-linear-equation.jpg"
+  },
+  {
+   "slug": "73-convolution",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/73-convolution-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/73-convolution-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/73-convolution.jpg"
+  },
+  {
+   "slug": "74-fourier-spectral",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/74-fourier-spectral-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/74-fourier-spectral-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/74-fourier-spectral.jpg"
+  },
+  {
+   "slug": "75-wavelet",
+   "fullscreen": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/fullscreen/75-wavelet-1920x1080.jpg",
+   "mobile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/mobile/75-wavelet-640.jpg",
+   "tile": "https://fin-dsp.github.io/fin-dsp-video-research/fin-dsp-75-modes/tiles/75-wavelet.jpg"
+  }
+ ],
+ "repo": "FIN-DSP/fin-dsp-video-research"
+}
